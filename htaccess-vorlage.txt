@@ -1,0 +1,8 @@
+# Vorschau hinter einem Passwort verstecken.
+# Vorher auf dem Server einmalig eine Passwortdatei anlegen:
+#     htpasswd -c /pfad/ausserhalb/des/webroots/.htpasswd benutzername
+# Danach den Pfad unten eintragen und diese Datei in .htaccess umbenennen.
+AuthType Basic
+AuthName "Stapelweise Vorschau"
+AuthUserFile /pfad/ausserhalb/des/webroots/.htpasswd
+Require valid-user
